@@ -1,0 +1,41 @@
+project:
+  type: website
+
+website:
+  title: "Capstone project"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home Page 
+      - href: index.qmd
+        text: About you 
+      - href: introduction.qmd
+        text: Introduction
+      - href: datasource.qmd
+        text: Data Sources
+      - href: dataviz.qmd
+        text: Data Visualization
+      - href: eda.qmd
+        text: Exploratory Data Analysis
+      - href: untsmodel.qmd
+        text: Univariate TS Models (ARIMA/SARIMA)
+      - href: multits.qmd
+        text: Multivariate TS Models (ARIMAX/SARIMAX/VAR)
+      - href: ftsm.qmd
+        text: Financial Time Series Models (ARCH/GARCH)
+      - href: DLts.qmd
+        text: Deep Learning for TS
+      - href: interrupted.qmd
+        text: Interrupted TS/ARFIMA/Spectral Analysis
+      - href: conclusion.qmd
+        text: Conclusions
+      
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: true
+
+
+
